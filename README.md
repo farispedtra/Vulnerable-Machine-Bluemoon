@@ -178,19 +178,6 @@ The BlueMoon machine was compromised through:
 4.  SSH access
 5.  Docker privilege escalation
 
-------------------------------------------------------------------------
 
-# Tools Used
 
--   Nmap
--   DIRB
--   FTP
--   SSH
--   Docker
--   Kali Linux
 
-------------------------------------------------------------------------
-
-# Disclaimer
-
-This write-up is for **educational and ethical hacking practice only**.
